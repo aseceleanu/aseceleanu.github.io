@@ -13,6 +13,8 @@ I am a professor of mathematics at the University of Nebraska-Lincoln. My resear
 
 In 2026 I co-organize the workshop [Asymptotic Invariants of Linear Systems and Homogeneous Ideals with Symmetries](https://www.mfo.de/www/activity/2637b) in Oberwolfach.
 
+In 2027 I am lecturing at the [Summer School on Commutative Algebra, Algebraic Geometry, and Applications](https://sites.psu.edu/caagtaiwan2027/) in Taiwan.
+
 I am an editor for the [Journal of Commutative Algebra](https://rmmc.asu.edu/jca/jca.html) and [Combinatorial Commutative Algebra](https://mulpress.mcmaster.ca/CCA/). Please consider submitting your relevant work.
 
 
