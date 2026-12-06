@@ -20,3 +20,7 @@ Below are notes from graduate topics courses and other lecture series I have tau
 * [Lefschetz Properties through a Topological Lense](../files/Lefschetz Preparatory School.pdf) notes for the graduate school Preparatory School on Lefschetz Properties in Krakow, 2024.
 
 * [Algebraic Geometry](../files/Math953Notes.pdf) notes for Math 953 in Spring 2025.
+
+* Supplemental worksheets for Math 905 in Fall 2026:
+	- Hilbert Function [worksheet](../files/8.39-Hilbert-Functions-accessible-without-solutions.pdf) [solutions](../files/8.39-Hilbert-Functions-accessible-with-solutions.pdf)
+	- Hilbert-Samuel Function [worksheet](../files/8.40-Hilbert-Samuel-accessible-without-solutions.pdf) [solutions](../files/8.40-Hilbert-Samuel-accessible-with-solutions.pdf)
