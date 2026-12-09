@@ -35,5 +35,10 @@ See the [NEMO learning seminar](https://docs.google.com/document/d/11gqgl6G-DWOR
 
 Fall 2026 - Classical and Quantum Error Correcting Codes
 ---------------------------------------------------------------------------------
-Project mentored by [Dr. Christine Kelley](https://math.unl.edu/person/christine-kelley/) with graduate assistant [Fares Soufan](https://math.unl.edu/person/fares-soufan/). Apply [here](https://forms.gle/cjGUaSCkxSMuaqih7) by August 15, 2026 to participate in this project.
+Project mentored by [Dr. Christine Kelley](https://math.unl.edu/person/christine-kelley/) with graduate assistant [Fares Soufan](https://math.unl.edu/person/fares-soufan/) with student participants 
+
+
+Spring 2027 - Quantum Information Theory
+--------------------------------------------------------
+Project mentored by [Dr. Adam LaClair](https://sites.google.com/view/adamlaclair/home). This project will be similar to that of Spring 2026. Please refer above for the topics covered. Apply [here](https://forms.gle/4gdgMNvPjSBkJest9) to participate by January 5, 2027.
 
