@@ -35,7 +35,7 @@ See the [NEMO learning seminar](https://docs.google.com/document/d/11gqgl6G-DWOR
 
 Fall 2026 - Classical and Quantum Error Correcting Codes
 ---------------------------------------------------------------------------------
-Project mentored by [Dr. Christine Kelley](https://math.unl.edu/person/christine-kelley/) with graduate assistant [Fares Soufan](https://math.unl.edu/person/fares-soufan/) with student participants 
+Project mentored by [Dr. Christine Kelley](https://math.unl.edu/person/christine-kelley/) with graduate assistant [Fares Soufan](https://math.unl.edu/person/fares-soufan/) and student participants Riley Brown, Alex Hermsen, Thanish Kashyap, Matthew Moisseyev.
 
 
 Spring 2027 - Quantum Information Theory
